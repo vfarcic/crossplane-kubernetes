@@ -19,7 +19,7 @@
     "vals@0.51.1",
     "azure-cli@2.93.0",
     "awscli2@2.36.31",
-    "nushell@0.116.1",
+    "nushell@0.117.0",
     "git@2.56.1"
   ],
   "shell": {
