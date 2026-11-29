@@ -724,41 +724,41 @@
         }
       }
     },
-    "nushell@0.116.1": {
-      "last_modified": "2026-10-14T08:20:44Z",
-      "resolved": "github:NixOS/nixpkgs/319e4cebef10cbb636c6ea392137b52ad105336a#nushell",
+    "nushell@0.117.0": {
+      "last_modified": "2026-11-28T20:25:06Z",
+      "resolved": "github:NixOS/nixpkgs/9de57ddbd4f8f6001f08020a2db0187e2e499888#nushell",
       "source": "devbox-search",
-      "version": "0.116.1",
+      "version": "0.117.0",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/7vxqlphgmdxp7b6brpp7q364lww346hh-nushell-0.116.1",
+              "path": "/nix/store/x1n4x4bh912jb0gim3bik76r7d82jmav-nushell-0.117.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/7vxqlphgmdxp7b6brpp7q364lww346hh-nushell-0.116.1"
+          "store_path": "/nix/store/x1n4x4bh912jb0gim3bik76r7d82jmav-nushell-0.117.0"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/frwj4k6j9y16w270flyfgidb4gcyvscn-nushell-0.116.1",
+              "path": "/nix/store/iw4b4npfv7p7pqj5h6dn1gjfgg2ayi5b-nushell-0.117.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/frwj4k6j9y16w270flyfgidb4gcyvscn-nushell-0.116.1"
+          "store_path": "/nix/store/iw4b4npfv7p7pqj5h6dn1gjfgg2ayi5b-nushell-0.117.0"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/mqhcxa62b673lqrcf8wacji429x3iyww-nushell-0.116.1",
+              "path": "/nix/store/3vskl0588rklwzl31mibypgw79rmfcav-nushell-0.117.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/mqhcxa62b673lqrcf8wacji429x3iyww-nushell-0.116.1"
+          "store_path": "/nix/store/3vskl0588rklwzl31mibypgw79rmfcav-nushell-0.117.0"
         }
       }
     },
