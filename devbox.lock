@@ -101,51 +101,41 @@
         }
       }
     },
-    "bat@0.26.1": {
-      "last_modified": "2025-12-03T03:51:48Z",
-      "resolved": "github:NixOS/nixpkgs/cadcc8de247676e4751c9d4a935acb2c0b059113#bat",
+    "bat@0.27.0": {
+      "last_modified": "2026-11-29T13:33:18Z",
+      "resolved": "github:NixOS/nixpkgs/d9479961b0aad699cf4ab2f6b5b4d8751dabeaea#bat",
       "source": "devbox-search",
-      "version": "0.26.1",
+      "version": "0.27.0",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/wwxcmvd195g5bfzbz5k25z1cx5hm8w65-bat-0.26.1",
+              "path": "/nix/store/w5f6wndx5dp7yz517f3cclahkvk31fab-bat-0.27.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/wwxcmvd195g5bfzbz5k25z1cx5hm8w65-bat-0.26.1"
+          "store_path": "/nix/store/w5f6wndx5dp7yz517f3cclahkvk31fab-bat-0.27.0"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/7n9nclr7b0nr2z83dqssryf0as8931w3-bat-0.26.1",
+              "path": "/nix/store/6rgq322vsi804fncr5xg0vpwj6wva1cg-bat-0.27.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/7n9nclr7b0nr2z83dqssryf0as8931w3-bat-0.26.1"
-        },
-        "x86_64-darwin": {
-          "outputs": [
-            {
-              "name": "out",
-              "path": "/nix/store/199xfy9ra365pxifc00xq62f1rgfnd60-bat-0.26.1",
-              "default": true
-            }
-          ],
-          "store_path": "/nix/store/199xfy9ra365pxifc00xq62f1rgfnd60-bat-0.26.1"
+          "store_path": "/nix/store/6rgq322vsi804fncr5xg0vpwj6wva1cg-bat-0.27.0"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/01wp2vgd70ssmk4fmkc2lh98jkyxnxvv-bat-0.26.1",
+              "path": "/nix/store/hc2h87qfh3najzd2a21lrljv96yn8hp2-bat-0.27.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/01wp2vgd70ssmk4fmkc2lh98jkyxnxvv-bat-0.26.1"
+          "store_path": "/nix/store/hc2h87qfh3najzd2a21lrljv96yn8hp2-bat-0.27.0"
         }
       }
     },
