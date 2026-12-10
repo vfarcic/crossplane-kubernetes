@@ -628,41 +628,41 @@
         }
       }
     },
-    "kubernetes-helm@4.3.2": {
-      "last_modified": "2026-11-15T01:20:14Z",
-      "resolved": "github:NixOS/nixpkgs/1c872b8c508bbbfebc1b0b74777ff391ce0a574c#kubernetes-helm",
+    "kubernetes-helm@4.3.3": {
+      "last_modified": "2026-12-08T14:15:20Z",
+      "resolved": "github:NixOS/nixpkgs/9215894a320ddc5c43b6bae70a5aee66b7fe061a#kubernetes-helm",
       "source": "devbox-search",
-      "version": "4.3.2",
+      "version": "4.3.3",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/ds670ri2ny936bh0ikjnmwn3rl1lhb01-kubernetes-helm-4.3.2",
+              "path": "/nix/store/cznlsdxsd89clh9svs18lqknsmkk21pl-kubernetes-helm-4.3.3",
               "default": true
             }
           ],
-          "store_path": "/nix/store/ds670ri2ny936bh0ikjnmwn3rl1lhb01-kubernetes-helm-4.3.2"
+          "store_path": "/nix/store/cznlsdxsd89clh9svs18lqknsmkk21pl-kubernetes-helm-4.3.3"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/jsc4d154qyhhmbqzlk8fbdqrf42pwasn-kubernetes-helm-4.3.2",
+              "path": "/nix/store/p4vrpnawazcbia2dbyj5bf1jdjdhwfsl-kubernetes-helm-4.3.3",
               "default": true
             }
           ],
-          "store_path": "/nix/store/jsc4d154qyhhmbqzlk8fbdqrf42pwasn-kubernetes-helm-4.3.2"
+          "store_path": "/nix/store/p4vrpnawazcbia2dbyj5bf1jdjdhwfsl-kubernetes-helm-4.3.3"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/gb1ghwb4kdp1cj1m9afgfifxzh900q2l-kubernetes-helm-4.3.2",
+              "path": "/nix/store/3lrkmbcwzxw8zqi134bv7r9fhfw9dshl-kubernetes-helm-4.3.3",
               "default": true
             }
           ],
-          "store_path": "/nix/store/gb1ghwb4kdp1cj1m9afgfifxzh900q2l-kubernetes-helm-4.3.2"
+          "store_path": "/nix/store/3lrkmbcwzxw8zqi134bv7r9fhfw9dshl-kubernetes-helm-4.3.3"
         }
       }
     },
