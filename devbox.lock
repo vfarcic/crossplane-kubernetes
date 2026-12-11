@@ -752,51 +752,41 @@
         }
       }
     },
-    "upbound@0.40.3": {
-      "last_modified": "2025-09-18T16:33:27Z",
-      "resolved": "github:NixOS/nixpkgs/f4b140d5b253f5e2a1ff4e5506edbf8267724bde#upbound",
+    "upbound@0.56.0": {
+      "last_modified": "2026-12-08T14:15:20Z",
+      "resolved": "github:NixOS/nixpkgs/9215894a320ddc5c43b6bae70a5aee66b7fe061a#upbound",
       "source": "devbox-search",
-      "version": "0.40.3",
+      "version": "0.56.0",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/mq6zxfk7w39b6x7h3v3ail0ny44skq4j-upbound-0.40.3",
+              "path": "/nix/store/iiiqwmp22znh87c9iq7diyyb5gzk13k4-upbound-0.56.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/mq6zxfk7w39b6x7h3v3ail0ny44skq4j-upbound-0.40.3"
+          "store_path": "/nix/store/iiiqwmp22znh87c9iq7diyyb5gzk13k4-upbound-0.56.0"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/79jvlib5n5abjn9v05j9q34ry3mgzs3r-upbound-0.40.3",
+              "path": "/nix/store/m04w2hwcgkhmdzyj9kz47zizl3dw8x8x-upbound-0.56.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/79jvlib5n5abjn9v05j9q34ry3mgzs3r-upbound-0.40.3"
-        },
-        "x86_64-darwin": {
-          "outputs": [
-            {
-              "name": "out",
-              "path": "/nix/store/a0bszav5m5a3r4npp170bfi7ndpxarkj-upbound-0.40.3",
-              "default": true
-            }
-          ],
-          "store_path": "/nix/store/a0bszav5m5a3r4npp170bfi7ndpxarkj-upbound-0.40.3"
+          "store_path": "/nix/store/m04w2hwcgkhmdzyj9kz47zizl3dw8x8x-upbound-0.56.0"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/di8hlphb52nd11cgia3nllnig0rvahba-upbound-0.40.3",
+              "path": "/nix/store/8xp0vrb9kz150awjkkyr2i7cvasqh3gi-upbound-0.56.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/di8hlphb52nd11cgia3nllnig0rvahba-upbound-0.40.3"
+          "store_path": "/nix/store/8xp0vrb9kz150awjkkyr2i7cvasqh3gi-upbound-0.56.0"
         }
       }
     },
