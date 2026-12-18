@@ -139,41 +139,41 @@
         }
       }
     },
-    "crossplane-cli@2.5.0": {
-      "last_modified": "2026-10-08T19:21:32Z",
-      "resolved": "github:NixOS/nixpkgs/8edc0c72e3a38faf5434e40d1f19431125fe4b30#crossplane-cli",
+    "crossplane-cli@2.5.1": {
+      "last_modified": "2026-12-17T07:46:21Z",
+      "resolved": "github:NixOS/nixpkgs/1e69be93f90631933f1b6cb823bc985c152d2575#crossplane-cli",
       "source": "devbox-search",
-      "version": "2.5.0",
+      "version": "2.5.1",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/n92chmz986pwy12j5ph01w4cmayn947w-crossplane-cli-2.5.0",
+              "path": "/nix/store/br7pmz1qjl85ik42xrynhwza8r78hhci-crossplane-cli-2.5.1",
               "default": true
             }
           ],
-          "store_path": "/nix/store/n92chmz986pwy12j5ph01w4cmayn947w-crossplane-cli-2.5.0"
+          "store_path": "/nix/store/br7pmz1qjl85ik42xrynhwza8r78hhci-crossplane-cli-2.5.1"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/8n73z96krnr2hqp8bp10v72p6llj05by-crossplane-cli-2.5.0",
+              "path": "/nix/store/ilqj8ks70x31a39jjwb1k8lfmjk1gvk6-crossplane-cli-2.5.1",
               "default": true
             }
           ],
-          "store_path": "/nix/store/8n73z96krnr2hqp8bp10v72p6llj05by-crossplane-cli-2.5.0"
+          "store_path": "/nix/store/ilqj8ks70x31a39jjwb1k8lfmjk1gvk6-crossplane-cli-2.5.1"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/1kgwhvy1z9qd2mcf7pc18ms0q2y03s5f-crossplane-cli-2.5.0",
+              "path": "/nix/store/q9ysh09dn9f19gha1i0j5d43a17psm60-crossplane-cli-2.5.1",
               "default": true
             }
           ],
-          "store_path": "/nix/store/1kgwhvy1z9qd2mcf7pc18ms0q2y03s5f-crossplane-cli-2.5.0"
+          "store_path": "/nix/store/q9ysh09dn9f19gha1i0j5d43a17psm60-crossplane-cli-2.5.1"
         }
       }
     },
