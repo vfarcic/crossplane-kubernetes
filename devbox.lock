@@ -1,53 +1,53 @@
 {
   "lockfile_version": "1",
   "packages": {
-    "awscli2@2.36.31": {
-      "last_modified": "2026-10-19T15:20:57Z",
-      "resolved": "github:NixOS/nixpkgs/682ba80136e2c8dacd6b8900f578a72329458901#awscli2",
+    "awscli2@2.39.4": {
+      "last_modified": "2026-12-24T13:03:40Z",
+      "resolved": "github:NixOS/nixpkgs/c6886d43ba48ee635b6fdd0959ce725b4d72efd2#awscli2",
       "source": "devbox-search",
-      "version": "2.36.31",
+      "version": "2.39.4",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/72hp4lvxqccgnphhxmvqnmpkrr52p87h-awscli2-2.36.31",
+              "path": "/nix/store/86blj7mdrzmb2lkvsj6r2m00xf47iag0-awscli2-2.39.4",
               "default": true
             },
             {
               "name": "dist",
-              "path": "/nix/store/pxb41l4m72ic6ga9vwpiwslqx5vy5z15-awscli2-2.36.31-dist"
+              "path": "/nix/store/ljl68lr18ngq0w952rz80ha16nngz6kf-awscli2-2.39.4-dist"
             }
           ],
-          "store_path": "/nix/store/72hp4lvxqccgnphhxmvqnmpkrr52p87h-awscli2-2.36.31"
+          "store_path": "/nix/store/86blj7mdrzmb2lkvsj6r2m00xf47iag0-awscli2-2.39.4"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/d44673s1w5izbzw0k0arlb1cmy8nfwh4-awscli2-2.36.31",
+              "path": "/nix/store/fjhiqj04dxz79dsrfagj8ssbvh9bxb7m-awscli2-2.39.4",
               "default": true
             },
             {
               "name": "dist",
-              "path": "/nix/store/rlp0zkafkkdymvhb8ydpqm4rs82f467h-awscli2-2.36.31-dist"
+              "path": "/nix/store/35l56my04fp5g2f2naw4f4610wcj05z3-awscli2-2.39.4-dist"
             }
           ],
-          "store_path": "/nix/store/d44673s1w5izbzw0k0arlb1cmy8nfwh4-awscli2-2.36.31"
+          "store_path": "/nix/store/fjhiqj04dxz79dsrfagj8ssbvh9bxb7m-awscli2-2.39.4"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/mmxa82gymjhm5xqj9m5xiv90an485nw7-awscli2-2.36.31",
+              "path": "/nix/store/q5f3v7sjpfvikiy6b242ya3kq5im2m2x-awscli2-2.39.4",
               "default": true
             },
             {
               "name": "dist",
-              "path": "/nix/store/m64k6ish3fyyr1ldmyvq231i0qhhmm21-awscli2-2.36.31-dist"
+              "path": "/nix/store/widb9fvkmmjyizjzbgsg1a4l8izf03g7-awscli2-2.39.4-dist"
             }
           ],
-          "store_path": "/nix/store/mmxa82gymjhm5xqj9m5xiv90an485nw7-awscli2-2.36.31"
+          "store_path": "/nix/store/q5f3v7sjpfvikiy6b242ya3kq5im2m2x-awscli2-2.39.4"
         }
       }
     },
