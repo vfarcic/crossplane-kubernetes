@@ -51,53 +51,53 @@
         }
       }
     },
-    "azure-cli@2.93.0": {
-      "last_modified": "2026-11-28T20:25:06Z",
-      "resolved": "github:NixOS/nixpkgs/9de57ddbd4f8f6001f08020a2db0187e2e499888#azure-cli",
+    "azure-cli@2.94.1": {
+      "last_modified": "2026-12-24T13:03:40Z",
+      "resolved": "github:NixOS/nixpkgs/c6886d43ba48ee635b6fdd0959ce725b4d72efd2#azure-cli",
       "source": "devbox-search",
-      "version": "2.93.0",
+      "version": "2.94.1",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/hvv5m77xlxqvpzik0ss91gg56hrnb4wk-python3.14-azure-cli-2.93.0",
+              "path": "/nix/store/k2cv30074xxilkrq2k04zkrc9c96zzmf-python3.14-azure-cli-2.94.1",
               "default": true
             },
             {
               "name": "dist",
-              "path": "/nix/store/3q6dz5wbvaz6ikswadjxbk9kf6dwn6fs-python3.14-azure-cli-2.93.0-dist"
+              "path": "/nix/store/h8lsgaxgz9a9mkimxmdlxrcqxxrr6axy-python3.14-azure-cli-2.94.1-dist"
             }
           ],
-          "store_path": "/nix/store/hvv5m77xlxqvpzik0ss91gg56hrnb4wk-python3.14-azure-cli-2.93.0"
+          "store_path": "/nix/store/k2cv30074xxilkrq2k04zkrc9c96zzmf-python3.14-azure-cli-2.94.1"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/vnbyigdckfcf6w8sj4cgkw32f0jdbxbq-python3.14-azure-cli-2.93.0",
+              "path": "/nix/store/i9xn057x111sz310mpp3gpr1szbr8aq0-python3.14-azure-cli-2.94.1",
               "default": true
             },
             {
               "name": "dist",
-              "path": "/nix/store/q5vdgzkj4xd3sy3fdai40ynqglghfgm3-python3.14-azure-cli-2.93.0-dist"
+              "path": "/nix/store/4nxxd2blbq4b5aiy1ngbbfif4567ibfr-python3.14-azure-cli-2.94.1-dist"
             }
           ],
-          "store_path": "/nix/store/vnbyigdckfcf6w8sj4cgkw32f0jdbxbq-python3.14-azure-cli-2.93.0"
+          "store_path": "/nix/store/i9xn057x111sz310mpp3gpr1szbr8aq0-python3.14-azure-cli-2.94.1"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/yfbxrfs8g4jwd87xbki23mpdy7kfzfgc-python3.14-azure-cli-2.93.0",
+              "path": "/nix/store/0qv6s8qss1bfv9k6z4a4841vfyhcw149-python3.14-azure-cli-2.94.1",
               "default": true
             },
             {
               "name": "dist",
-              "path": "/nix/store/fgdi812fz5lxbywa3pmvyyw6rnn7p676-python3.14-azure-cli-2.93.0-dist"
+              "path": "/nix/store/5vzj6csj1kknmlvbxdk4fr1avab4dssb-python3.14-azure-cli-2.94.1-dist"
             }
           ],
-          "store_path": "/nix/store/yfbxrfs8g4jwd87xbki23mpdy7kfzfgc-python3.14-azure-cli-2.93.0"
+          "store_path": "/nix/store/0qv6s8qss1bfv9k6z4a4841vfyhcw149-python3.14-azure-cli-2.94.1"
         }
       }
     },

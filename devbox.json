@@ -17,7 +17,7 @@
     "kcl-cli@0.8.9",
     "path:gcloud#google-cloud-sdk",
     "vals@0.52.0",
-    "azure-cli@2.93.0",
+    "azure-cli@2.94.1",
     "awscli2@2.39.4",
     "nushell@0.117.0",
     "git@2.56.1"
