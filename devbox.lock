@@ -876,51 +876,41 @@
         }
       }
     },
-    "watchexec@2.5.1": {
-      "last_modified": "2026-08-27T07:16:00Z",
-      "resolved": "github:NixOS/nixpkgs/c27cdad491a991b11ed731760aa2ef8db0cb0410#watchexec",
+    "watchexec@2.10.0": {
+      "last_modified": "2026-12-31T06:48:56Z",
+      "resolved": "github:NixOS/nixpkgs/2996381a2e5e795cb45c4fa0d24255d4684a71f1#watchexec",
       "source": "devbox-search",
-      "version": "2.5.1",
+      "version": "2.10.0",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/x1bbix4ijshs310xfc8z8y3i4x1k2p8v-watchexec-2.5.1",
+              "path": "/nix/store/gmizjyxa889f9lvx4i17miyjfmfdw5g5-watchexec-2.10.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/x1bbix4ijshs310xfc8z8y3i4x1k2p8v-watchexec-2.5.1"
+          "store_path": "/nix/store/gmizjyxa889f9lvx4i17miyjfmfdw5g5-watchexec-2.10.0"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/ih87m8w1vrwfzqlv2qwx4fg6vmi7j0h0-watchexec-2.5.1",
+              "path": "/nix/store/kr9srk64dg37f06h1c3qj7sqr5cjlkkp-watchexec-2.10.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/ih87m8w1vrwfzqlv2qwx4fg6vmi7j0h0-watchexec-2.5.1"
-        },
-        "x86_64-darwin": {
-          "outputs": [
-            {
-              "name": "out",
-              "path": "/nix/store/8jq851bh3389k2y1kc7b7ddxrn3knjq0-watchexec-2.5.1",
-              "default": true
-            }
-          ],
-          "store_path": "/nix/store/8jq851bh3389k2y1kc7b7ddxrn3knjq0-watchexec-2.5.1"
+          "store_path": "/nix/store/kr9srk64dg37f06h1c3qj7sqr5cjlkkp-watchexec-2.10.0"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/3pp6q6jpywzn2r6298sn48fid4d1xc8v-watchexec-2.5.1",
+              "path": "/nix/store/yhvpzpkv81vaxqnj7ps0mbvslz3np6sb-watchexec-2.10.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/3pp6q6jpywzn2r6298sn48fid4d1xc8v-watchexec-2.5.1"
+          "store_path": "/nix/store/yhvpzpkv81vaxqnj7ps0mbvslz3np6sb-watchexec-2.10.0"
         }
       }
     },
